@@ -1,0 +1,78 @@
+{
+  "project": "countdown-timer",
+  "branchName": "ralph/countdown-timer",
+  "description": "Node.js 命令行倒计时工具 - 支持命令行参数和交互式输入，MM:SS 格式实时显示，结束响铃提示",
+  "userStories": [
+    {
+      "id": "US-001",
+      "title": "项目初始化",
+      "description": "As a developer, I need the project scaffolding so that I have a working Node.js project structure.",
+      "acceptanceCriteria": [
+        "package.json with name countdown-timer, version 1.0.0, bin field pointing to bin/countdown.js",
+        "bin/countdown.js exists with #!/usr/bin/env node shebang",
+        "bin/countdown.js is executable (chmod +x)",
+        "node bin/countdown.js --help runs without error"
+      ],
+      "priority": 1,
+      "passes": true,
+      "notes": ""
+    },
+    {
+      "id": "US-002",
+      "title": "命令行参数输入",
+      "description": "As a user, I want to run countdown 30 so that I can quickly start a timer without interaction.",
+      "acceptanceCriteria": [
+        "node bin/countdown.js 30 correctly receives argument 30",
+        "node bin/countdown.js with no arguments falls through to interactive mode",
+        "Argument parsing uses process.argv"
+      ],
+      "priority": 2,
+      "passes": true,
+      "notes": ""
+    },
+    {
+      "id": "US-003",
+      "title": "交互式输入",
+      "description": "As a user, I want to be prompted for input when I run the tool without arguments, so that I have a guided experience.",
+      "acceptanceCriteria": [
+        "Running without arguments prints prompt: 请输入倒计时秒数：",
+        "Reads user input as a number",
+        "Uses Node.js built-in readline module (no third-party dependencies)"
+      ],
+      "priority": 3,
+      "passes": true,
+      "notes": ""
+    },
+    {
+      "id": "US-004",
+      "title": "输入校验",
+      "description": "As a user, I want clear error messages for invalid input so that I know what went wrong.",
+      "acceptanceCriteria": [
+        "Non-numeric input shows: 错误：请输入有效的数字",
+        "Negative number shows: 错误：秒数必须大于 0",
+        "Zero shows: 错误：秒数必须大于 0",
+        "Decimal input is floored with Math.floor",
+        "Input over 86400 shows: 错误：最大支持 86400 秒（24小时）",
+        "Exits with non-zero exit code on validation failure"
+      ],
+      "priority": 4,
+      "passes": true,
+      "notes": ""
+    },
+    {
+      "id": "US-005",
+      "title": "倒计时显示与结束提示",
+      "description": "As a user, I want to see a real-time countdown in MM:SS format on a single line, and hear a beep when it finishes.",
+      "acceptanceCriteria": [
+        "Uses \\r to overwrite same line, format: ⏳ MM:SS",
+        "Updates every second, counting down from input to 00:00",
+        "At 00:00 prints newline then 🔔 时间到！",
+        "Outputs \\x07 (BEL character) to trigger terminal bell",
+        "User can interrupt with Ctrl+C at any time"
+      ],
+      "priority": 5,
+      "passes": true,
+      "notes": ""
+    }
+  ]
+}

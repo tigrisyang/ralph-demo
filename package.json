@@ -1,0 +1,10 @@
+{
+  "name": "countdown-timer",
+  "version": "1.0.0",
+  "description": "Node.js 命令行倒计时工具",
+  "bin": {
+    "countdown": "bin/countdown.js"
+  },
+  "scripts": {},
+  "license": "MIT"
+}
