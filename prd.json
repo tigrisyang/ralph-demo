@@ -40,7 +40,7 @@
         "Uses Node.js built-in readline module (no third-party dependencies)"
       ],
       "priority": 3,
-      "passes": false,
+      "passes": true,
       "notes": ""
     },
     {
