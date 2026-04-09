@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(export BRIA_API_KEY=\"1eaa6426c6414dc58d142f73dd6f283b\")",
+      "Bash(python3 -m json.tool)",
+      "Bash(unset HTTPS_PROXY)",
+      "Bash(unset HTTP_PROXY)",
+      "Bash(unset https_proxy)",
+      "Bash(unset http_proxy)",
+      "Bash(mkdir -p ~/.claude/skills/)",
+      "Bash(cp -r \"/Users/tigris/Documents/Claude code/Tigris/Test2604/ralph-temp/skills/prd\" ~/.claude/skills/)",
+      "Bash(cp -r \"/Users/tigris/Documents/Claude code/Tigris/Test2604/ralph-temp/skills/ralph\" ~/.claude/skills/)",
+      "Bash(mkdir -p \"/Users/tigris/Documents/Claude code/Tigris/Test2604/scripts/ralph\")",
+      "Bash(cp \"/Users/tigris/Documents/Claude code/Tigris/Test2604/ralph-temp/ralph.sh\" \"/Users/tigris/Documents/Claude code/Tigris/Test2604/scripts/ralph/\")",
+      "Bash(cp \"/Users/tigris/Documents/Claude code/Tigris/Test2604/ralph-temp/CLAUDE.md\" \"/Users/tigris/Documents/Claude code/Tigris/Test2604/scripts/ralph/CLAUDE.md\")",
+      "Bash(chmod +x \"/Users/tigris/Documents/Claude code/Tigris/Test2604/scripts/ralph/ralph.sh\")"
+    ]
+  }
+}

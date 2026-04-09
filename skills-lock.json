@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "bria-ai": {
+      "source": "bria-ai/bria-skill",
+      "sourceType": "github",
+      "computedHash": "280e4367a0b07aa089f687bc4334651ca2e0fb55613e9c330ca1d34f8106b7eb"
+    }
+  }
+}
