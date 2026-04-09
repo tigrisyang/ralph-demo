@@ -71,7 +71,7 @@
         "User can interrupt with Ctrl+C at any time"
       ],
       "priority": 5,
-      "passes": false,
+      "passes": true,
       "notes": ""
     }
   ]
